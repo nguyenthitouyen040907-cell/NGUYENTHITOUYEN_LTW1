@@ -86,7 +86,7 @@ $methods = [
 
         
         .banner {
-            background: linear-gradient(135deg, #172554, #2563eb);
+            background: linear-gradient(135deg, #f7238d, #f31e4c);
             color: white;
             padding: 70px 0;
         }
@@ -162,7 +162,7 @@ $methods = [
             text-align: center;
             border-radius: 10px;
             transition: 0.3s;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 3px 10px rgba(10, 10, 9, 0.96);
         }
 
         .brand-item h5 {
@@ -198,17 +198,17 @@ $methods = [
 
         
         .footer {
-            background-color: #212529;
+            background-color: #f3f29e;
             color: white;
         }
 
         .footer h4,
         .footer h5 {
-            color: #ffc107;
+            color: #0f0f0d;
         }
 
         .footer p {
-            color: #ddd;
+            color: #131111;
             margin-bottom: 8px;
         }
 
