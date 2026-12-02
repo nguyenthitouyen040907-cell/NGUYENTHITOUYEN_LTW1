@@ -282,7 +282,7 @@ $methods = [
 
             <div class="col-md-6">
 
-                <h1>Chào mừng đến với Thế giới di động</h1>
+                <h1>Chào mừng đến với THẾ GIỚI DI ĐỘNG</h1>
 
                 <p>
                     Khám phá thế giới công nghệ hiện đại.
